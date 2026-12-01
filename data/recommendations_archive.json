@@ -474,6 +474,42 @@
     }
   },
   {
+    "id": "2026-12-01_IOT_CORE_ACCUMULATION_LEAPS",
+    "date": "2026-12-01",
+    "asset_type": "OPTION",
+    "category": "CORE_ACCUMULATION",
+    "ticker": "IOT",
+    "company_name": "IOT",
+    "sector": "TECH SOFTWARE",
+    "sub_industry": "Unknown",
+    "entry_price": 40.48,
+    "alpha_score": 65.1,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.07,
+      "macd_hist": 0.0,
+      "rvol": 1.35,
+      "retrace_type": "Stage2_Stack",
+      "reclaim_days": 1,
+      "market_structure": "NEUTRAL",
+      "beta": 0.82,
+      "adr_pct": 4.76,
+      "iv_rank": 11.2
+    },
+    "structure": {
+      "strategy": "Deep-ITM Call LEAPS",
+      "expiration": "2028-01-21",
+      "dte": 502,
+      "long_strike": 30.0,
+      "short_strike": null,
+      "net_debit": 13.72,
+      "stop_price": 34.34,
+      "tp1": 53.99,
+      "tp2": 61.97,
+      "shares": null
+    }
+  },
+  {
     "id": "2026-12-01_EOG_BALANCED_SWING_BCS",
     "date": "2026-12-01",
     "asset_type": "OPTION",
@@ -1031,6 +1067,42 @@
       "stop_price": 266.64,
       "tp1": 347.81,
       "tp2": 371.0,
+      "shares": null
+    }
+  },
+  {
+    "id": "2026-12-01_PLTR_CORE_ACCUMULATION_LEAPS",
+    "date": "2026-12-01",
+    "asset_type": "OPTION",
+    "category": "CORE_ACCUMULATION",
+    "ticker": "PLTR",
+    "company_name": "PLTR",
+    "sector": "TECH SOFTWARE",
+    "sub_industry": "Unknown",
+    "entry_price": 168.39,
+    "alpha_score": 49.2,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 48.84,
+      "macd_hist": 0.0,
+      "rvol": 1.17,
+      "retrace_type": "Stage2_Stack",
+      "reclaim_days": 1,
+      "market_structure": "NEUTRAL",
+      "beta": 2.04,
+      "adr_pct": 5.28,
+      "iv_rank": 50.0
+    },
+    "structure": {
+      "strategy": "Deep-ITM Call LEAPS",
+      "expiration": "2028-01-21",
+      "dte": 502,
+      "long_strike": 130.0,
+      "short_strike": null,
+      "net_debit": 51.86,
+      "stop_price": 148.18,
+      "tp1": 212.85,
+      "tp2": 239.12,
       "shares": null
     }
   },
