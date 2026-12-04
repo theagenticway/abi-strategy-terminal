@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-04",
+    "timestamp": "2026-12-04 14:01:19",
+    "total_alerts": 525,
+    "reclaims": 32,
+    "confirmed": 32,
+    "below": 493,
+    "dead": 0,
+    "retrace_ote": 72,
+    "retrace_db": 58,
+    "retrace_ema50": 173,
+    "retrace_ma150": 25,
+    "beta_lt_1": 389,
+    "beta_1_to_1_5": 50,
+    "beta_gt_1_5": 86,
+    "top_sectors": "FINANCIALS(70), HEALTHCARE(64), INDUSTRIALS(63)",
+    "macro_ratio": 0.06,
+    "total_alerts_session": 525,
+    "total_alerts_cumulative": 120374,
+    "reclaims_session": 32,
+    "reclaims_cumulative": 35953,
+    "winrate_session": "6.1%",
+    "winrate_cumulative": "29.9%",
+    "funnel_diagnostic": {
+      "scanned": 540,
+      "below_floor": 223,
+      "stale_reclaim": 270,
+      "wrong_retrace": 3,
+      "low_runway": 6,
+      "pending_eod": 0,
+      "illiquid_options": 3,
+      "qualified": 23
+    },
+    "offense_pct": 60,
+    "regime": "RISK-ON",
+    "regime_desc": "RISK-ON \u2014 Broad market expansion"
+  },
+  {
     "date": "2026-12-03",
     "timestamp": "2026-12-03 19:31:12",
     "total_alerts": 526,
@@ -7596,25 +7633,6 @@
     "beta_gt_1_5": 92,
     "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
     "macro_ratio": 0.31,
-    "regime": "MIXED"
-  },
-  {
-    "date": "2025-12-03",
-    "timestamp": "2026-09-06 20:09:31",
-    "total_alerts": 454,
-    "reclaims": 137,
-    "confirmed": 137,
-    "below": 317,
-    "dead": 0,
-    "retrace_ote": 42,
-    "retrace_db": 44,
-    "retrace_ema50": 358,
-    "retrace_ma150": 10,
-    "beta_lt_1": 285,
-    "beta_1_to_1_5": 78,
-    "beta_gt_1_5": 91,
-    "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
-    "macro_ratio": 0.3,
     "regime": "MIXED"
   }
 ]
