@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-10",
-    "timestamp": "2026-12-10 05:30:06",
+    "timestamp": "2026-12-10 06:20:19",
     "total_alerts": 525,
     "reclaims": 34,
     "confirmed": 34,
@@ -17,9 +17,9 @@
     "top_sectors": "FINANCIALS(70), HEALTHCARE(64), INDUSTRIALS(63)",
     "macro_ratio": 0.06,
     "total_alerts_session": 525,
-    "total_alerts_cumulative": 120656,
+    "total_alerts_cumulative": 120202,
     "reclaims_session": 34,
-    "reclaims_cumulative": 35556,
+    "reclaims_cumulative": 35472,
     "winrate_session": "6.5%",
     "winrate_cumulative": "29.5%",
     "funnel_diagnostic": {
