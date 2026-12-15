@@ -978,6 +978,42 @@
     }
   },
   {
+    "id": "2026-12-15_DHI_DOWNSIDE_HEDGE_BPS",
+    "date": "2026-12-15",
+    "asset_type": "OPTION",
+    "category": "DOWNSIDE_HEDGE",
+    "ticker": "DHI",
+    "company_name": "DHI",
+    "sector": "CONSUMER DISC",
+    "sub_industry": "Unknown",
+    "entry_price": 139.17,
+    "alpha_score": 0.0,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 0.0,
+      "macd_hist": 0.0,
+      "rvol": 1.0,
+      "retrace_type": "Resistance_Rejection",
+      "reclaim_days": 0,
+      "market_structure": "NEUTRAL",
+      "beta": 1.0,
+      "adr_pct": 2.0,
+      "iv_rank": 60.0
+    },
+    "structure": {
+      "strategy": "Bear Put Spread",
+      "expiration": "N/A",
+      "dte": 45,
+      "long_strike": 140.0,
+      "short_strike": 120.0,
+      "net_debit": 5.52,
+      "stop_price": 143.35,
+      "tp1": 122.47,
+      "tp2": 114.12,
+      "shares": null
+    }
+  },
+  {
     "id": "2026-12-14_SHOP_HIGH_RISK_SPRINT_EQUITY",
     "date": "2026-12-14",
     "asset_type": "EQUITY",
