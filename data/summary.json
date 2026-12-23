@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23 14:01:31",
+    "total_alerts": 524,
+    "reclaims": 58,
+    "confirmed": 58,
+    "below": 466,
+    "dead": 0,
+    "retrace_ote": 59,
+    "retrace_db": 77,
+    "retrace_ema50": 198,
+    "retrace_ma150": 25,
+    "beta_lt_1": 384,
+    "beta_1_to_1_5": 63,
+    "beta_gt_1_5": 77,
+    "top_sectors": "FINANCIALS(69), HEALTHCARE(64), INDUSTRIALS(63)",
+    "macro_ratio": 0.11,
+    "total_alerts_session": 524,
+    "total_alerts_cumulative": 121818,
+    "reclaims_session": 58,
+    "reclaims_cumulative": 34657,
+    "winrate_session": "11.1%",
+    "winrate_cumulative": "28.4%",
+    "funnel_diagnostic": {
+      "scanned": 540,
+      "below_floor": 311,
+      "stale_reclaim": 153,
+      "wrong_retrace": 4,
+      "low_runway": 9,
+      "pending_eod": 0,
+      "illiquid_options": 3,
+      "qualified": 45
+    },
+    "offense_pct": 35,
+    "regime": "RISK-OFF",
+    "regime_desc": "RISK-OFF \u2014 Defensive capital rotation"
+  },
+  {
     "date": "2026-12-22",
     "timestamp": "2026-12-22 21:36:51",
     "total_alerts": 524,
@@ -7867,25 +7904,6 @@
     "beta_gt_1_5": 85,
     "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
     "macro_ratio": 0.4,
-    "regime": "RISK-ON"
-  },
-  {
-    "date": "2025-12-22",
-    "timestamp": "2026-09-06 20:10:00",
-    "total_alerts": 454,
-    "reclaims": 186,
-    "confirmed": 186,
-    "below": 268,
-    "dead": 0,
-    "retrace_ote": 23,
-    "retrace_db": 62,
-    "retrace_ema50": 344,
-    "retrace_ma150": 25,
-    "beta_lt_1": 291,
-    "beta_1_to_1_5": 76,
-    "beta_gt_1_5": 87,
-    "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
-    "macro_ratio": 0.41,
     "regime": "RISK-ON"
   }
 ]
