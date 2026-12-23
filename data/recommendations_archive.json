@@ -1,41 +1,5 @@
 [
   {
-    "id": "2026-12-23_AMR_BALANCED_SWING_EQUITY",
-    "date": "2026-12-23",
-    "asset_type": "EQUITY",
-    "category": "BALANCED_SWING",
-    "ticker": "AMR",
-    "company_name": "AMR",
-    "sector": "ENERGY",
-    "sub_industry": "Unknown",
-    "entry_price": 153.85,
-    "alpha_score": 83.0,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 60.84,
-      "macd_hist": 0.0,
-      "rvol": 0.49,
-      "retrace_type": "EMA50",
-      "reclaim_days": 2,
-      "market_structure": "BULLISH_HH_HL",
-      "beta": 1.37,
-      "adr_pct": 4.36,
-      "iv_rank": 40.0
-    },
-    "structure": {
-      "strategy": "Common Shares",
-      "expiration": "N/A",
-      "dte": 0,
-      "long_strike": null,
-      "short_strike": null,
-      "net_debit": null,
-      "stop_price": 145.8,
-      "tp1": 173.97,
-      "tp2": 182.03,
-      "shares": 38
-    }
-  },
-  {
     "id": "2026-12-23_XEL_BALANCED_SWING_EQUITY",
     "date": "2026-12-23",
     "asset_type": "EQUITY",
@@ -44,18 +8,18 @@
     "company_name": "XEL",
     "sector": "UTILITIES",
     "sub_industry": "Unknown",
-    "entry_price": 79.22,
+    "entry_price": 79.26,
     "alpha_score": 79.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 51.8,
+      "rsi": 51.96,
       "macd_hist": 0.0,
-      "rvol": 0.16,
+      "rvol": 0.17,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
       "beta": 0.18,
-      "adr_pct": 1.51,
+      "adr_pct": 1.52,
       "iv_rank": 40.0
     },
     "structure": {
@@ -66,8 +30,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 76.99,
-      "tp1": 84.8,
-      "tp2": 87.03,
+      "tp1": 84.94,
+      "tp2": 87.21,
       "shares": 75
     }
   },
@@ -80,13 +44,13 @@
     "company_name": "CCEP",
     "sector": "CONSUMER STAPLES",
     "sub_industry": "Unknown",
-    "entry_price": 115.79,
+    "entry_price": 115.69,
     "alpha_score": 79.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 46.25,
+      "rsi": 45.93,
       "macd_hist": 0.0,
-      "rvol": 0.2,
+      "rvol": 0.22,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
@@ -101,9 +65,9 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 112.79,
-      "tp1": 123.29,
-      "tp2": 126.29,
+      "stop_price": 112.78,
+      "tp1": 122.97,
+      "tp2": 125.88,
       "shares": 51
     }
   },
@@ -188,13 +152,13 @@
     "company_name": "NFLX",
     "sector": "COMM SERVICES",
     "sub_industry": "Unknown",
-    "entry_price": 64.46,
+    "entry_price": 64.61,
     "alpha_score": 78.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 61.01,
+      "rsi": 61.41,
       "macd_hist": 0.0,
-      "rvol": 0.43,
+      "rvol": 0.45,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
@@ -209,10 +173,10 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 61.87,
-      "tp1": 70.93,
-      "tp2": 73.52,
-      "shares": 93
+      "stop_price": 61.88,
+      "tp1": 71.44,
+      "tp2": 74.16,
+      "shares": 92
     }
   },
   {
@@ -224,13 +188,13 @@
     "company_name": "VCR",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 390.6,
+    "entry_price": 390.81,
     "alpha_score": 77.0,
     "technical_snapshot": {
-      "ema50": 387.61,
-      "rsi": 52.73,
+      "ema50": 387.62,
+      "rsi": 52.91,
       "macd_hist": 0.0,
-      "rvol": 0.46,
+      "rvol": 0.51,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
@@ -246,8 +210,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 373.98,
-      "tp1": 488.25,
-      "tp2": 585.9,
+      "tp1": 488.51,
+      "tp2": 586.22,
       "shares": 15
     }
   },
@@ -260,13 +224,13 @@
     "company_name": "RSP",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 215.59,
+    "entry_price": 215.67,
     "alpha_score": 77.0,
     "technical_snapshot": {
       "ema50": 215.37,
-      "rsi": 51.44,
+      "rsi": 51.59,
       "macd_hist": 0.0,
-      "rvol": 0.32,
+      "rvol": 0.35,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
@@ -282,8 +246,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 204.24,
-      "tp1": 269.49,
-      "tp2": 323.38,
+      "tp1": 269.59,
+      "tp2": 323.5,
       "shares": 27
     }
   },
@@ -360,6 +324,78 @@
       "tp1": 80.36,
       "tp2": 81.89,
       "shares": 77
+    }
+  },
+  {
+    "id": "2026-12-23_AMR_BALANCED_SWING_EQUITY",
+    "date": "2026-12-23",
+    "asset_type": "EQUITY",
+    "category": "BALANCED_SWING",
+    "ticker": "AMR",
+    "company_name": "AMR",
+    "sector": "ENERGY",
+    "sub_industry": "Unknown",
+    "entry_price": 153.57,
+    "alpha_score": 76.0,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 60.66,
+      "macd_hist": 0.0,
+      "rvol": 0.55,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "BULLISH_HH_HL",
+      "beta": 1.38,
+      "adr_pct": 4.36,
+      "iv_rank": 40.0
+    },
+    "structure": {
+      "strategy": "Common Shares",
+      "expiration": "N/A",
+      "dte": 0,
+      "long_strike": null,
+      "short_strike": null,
+      "net_debit": null,
+      "stop_price": 145.78,
+      "tp1": 173.04,
+      "tp2": 180.83,
+      "shares": 39
+    }
+  },
+  {
+    "id": "2026-12-23_WAB_BALANCED_SWING_EQUITY",
+    "date": "2026-12-23",
+    "asset_type": "EQUITY",
+    "category": "BALANCED_SWING",
+    "ticker": "WAB",
+    "company_name": "WAB",
+    "sector": "INDUSTRIALS",
+    "sub_industry": "Unknown",
+    "entry_price": 287.78,
+    "alpha_score": 76.0,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.6,
+      "macd_hist": 0.0,
+      "rvol": 0.16,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "CONSOLIDATION_BASE",
+      "beta": 1.17,
+      "adr_pct": 2.46,
+      "iv_rank": 40.0
+    },
+    "structure": {
+      "strategy": "Common Shares",
+      "expiration": "N/A",
+      "dte": 0,
+      "long_strike": null,
+      "short_strike": null,
+      "net_debit": null,
+      "stop_price": 281.63,
+      "tp1": 303.15,
+      "tp2": 309.3,
+      "shares": 20
     }
   },
   {
@@ -443,13 +479,13 @@
     "company_name": "VHT",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 333.89,
+    "entry_price": 334.25,
     "alpha_score": 75.0,
     "technical_snapshot": {
-      "ema50": 333.57,
-      "rsi": 48.09,
+      "ema50": 333.58,
+      "rsi": 48.59,
       "macd_hist": 0.0,
-      "rvol": 0.64,
+      "rvol": 0.71,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
@@ -465,8 +501,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 295.96,
-      "tp1": 417.36,
-      "tp2": 500.83,
+      "tp1": 417.81,
+      "tp2": 501.38,
       "shares": 13
     }
   },
@@ -479,13 +515,13 @@
     "company_name": "VDC",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 241.73,
+    "entry_price": 241.71,
     "alpha_score": 75.0,
     "technical_snapshot": {
       "ema50": 242.52,
-      "rsi": 45.37,
+      "rsi": 45.34,
       "macd_hist": 0.0,
-      "rvol": 0.48,
+      "rvol": 0.51,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
@@ -501,8 +537,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 224.92,
-      "tp1": 302.16,
-      "tp2": 362.59,
+      "tp1": 302.14,
+      "tp2": 362.56,
       "shares": 24
     }
   },
@@ -626,18 +662,18 @@
     "company_name": "VFH",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 132.96,
+    "entry_price": 133.06,
     "alpha_score": 72.0,
     "technical_snapshot": {
       "ema50": 134.84,
-      "rsi": 47.95,
+      "rsi": 48.24,
       "macd_hist": 0.0,
-      "rvol": 0.21,
+      "rvol": 0.23,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "NEUTRAL",
       "beta": 0.58,
-      "adr_pct": 1.41,
+      "adr_pct": 1.42,
       "iv_rank": 40.0
     },
     "structure": {
@@ -648,8 +684,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 128.77,
-      "tp1": 166.2,
-      "tp2": 199.44,
+      "tp1": 166.32,
+      "tp2": 199.59,
       "shares": 45
     }
   },
@@ -770,19 +806,19 @@
     "company_name": "DT",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 52.33,
+    "entry_price": 52.44,
     "alpha_score": 68.3,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 60.49,
+      "rsi": 60.77,
       "macd_hist": 0.0,
-      "rvol": 0.28,
+      "rvol": 0.29,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 1.04,
       "adr_pct": 4.08,
-      "iv_rank": 28.2
+      "iv_rank": 28.3
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -790,10 +826,10 @@
       "dte": 502,
       "long_strike": 40.0,
       "short_strike": null,
-      "net_debit": 16.52,
+      "net_debit": 16.64,
       "stop_price": 44.88,
-      "tp1": 68.72,
-      "tp2": 78.41,
+      "tp1": 69.07,
+      "tp2": 78.9,
       "shares": null
     }
   },
@@ -881,19 +917,19 @@
     "company_name": "PAYX",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 110.5,
+    "entry_price": 110.25,
     "alpha_score": 66.6,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 46.58,
+      "rsi": 46.0,
       "macd_hist": 0.0,
-      "rvol": 0.29,
+      "rvol": 0.33,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": -0.14,
       "adr_pct": 2.47,
-      "iv_rank": 30.9
+      "iv_rank": 29.2
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -901,10 +937,10 @@
       "dte": 502,
       "long_strike": 85.0,
       "short_strike": null,
-      "net_debit": 34.34,
-      "stop_price": 97.24,
-      "tp1": 139.67,
-      "tp2": 156.91,
+      "net_debit": 34.07,
+      "stop_price": 97.02,
+      "tp1": 139.36,
+      "tp2": 156.56,
       "shares": null
     }
   },
@@ -941,6 +977,42 @@
       "stop_price": 140.51,
       "tp1": 183.28,
       "tp2": 195.5,
+      "shares": null
+    }
+  },
+  {
+    "id": "2026-12-23_NFLX_BALANCED_SWING_BCS",
+    "date": "2026-12-23",
+    "asset_type": "OPTION",
+    "category": "BALANCED_SWING",
+    "ticker": "NFLX",
+    "company_name": "NFLX",
+    "sector": "COMM SERVICES",
+    "sub_industry": "Unknown",
+    "entry_price": 64.61,
+    "alpha_score": 66.3,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 61.41,
+      "macd_hist": 0.0,
+      "rvol": 0.45,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "BULLISH_HH_HL",
+      "beta": 0.56,
+      "adr_pct": 3.18,
+      "iv_rank": 25.3
+    },
+    "structure": {
+      "strategy": "Bull Call Spread (45-60 DTE)",
+      "expiration": "2026-11-20",
+      "dte": 75,
+      "long_strike": 60.0,
+      "short_strike": 80.0,
+      "net_debit": 6.38,
+      "stop_price": 59.44,
+      "tp1": 77.53,
+      "tp2": 82.7,
       "shares": null
     }
   },
@@ -1025,19 +1097,19 @@
     "company_name": "SHOP",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 178.09,
+    "entry_price": 178.29,
     "alpha_score": 66.2,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 69.3,
+      "rsi": 69.39,
       "macd_hist": 0.0,
-      "rvol": 0.21,
+      "rvol": 0.23,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 1.5,
       "adr_pct": 5.11,
-      "iv_rank": 27.8
+      "iv_rank": 27.9
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -1045,10 +1117,10 @@
       "dte": 502,
       "long_strike": 140.0,
       "short_strike": null,
-      "net_debit": 52.34,
+      "net_debit": 52.55,
       "stop_price": 129.72,
-      "tp1": 284.5,
-      "tp2": 347.38,
+      "tp1": 285.14,
+      "tp2": 348.28,
       "shares": null
     }
   },
@@ -1210,11 +1282,11 @@
     "company_name": "MCHP",
     "sector": "TECH SEMIS",
     "sub_industry": "Unknown",
-    "entry_price": 66.19,
+    "entry_price": 66.45,
     "alpha_score": 65.3,
     "technical_snapshot": {
-      "ema50": 65.2,
-      "rsi": 56.18,
+      "ema50": 65.21,
+      "rsi": 56.54,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
@@ -1222,7 +1294,7 @@
       "market_structure": "BULLISH_HH_HL",
       "beta": 2.24,
       "adr_pct": 4.58,
-      "iv_rank": 69.4
+      "iv_rank": 69.6
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1232,9 +1304,9 @@
       "long_strike": 65.0,
       "short_strike": 80.0,
       "net_debit": 5.7,
-      "stop_price": 61.23,
-      "tp1": 76.12,
-      "tp2": 82.74,
+      "stop_price": 61.47,
+      "tp1": 76.42,
+      "tp2": 83.06,
       "shares": null
     }
   },
@@ -1325,19 +1397,19 @@
     "company_name": "IOT",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 42.6,
+    "entry_price": 42.78,
     "alpha_score": 62.2,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 55.08,
+      "rsi": 55.98,
       "macd_hist": 0.0,
-      "rvol": 0.23,
+      "rvol": 0.26,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 0.95,
       "adr_pct": 5.0,
-      "iv_rank": 2.8
+      "iv_rank": 2.5
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -1345,10 +1417,10 @@
       "dte": 502,
       "long_strike": 32.5,
       "short_strike": null,
-      "net_debit": 13.51,
+      "net_debit": 13.7,
       "stop_price": 35.38,
-      "tp1": 58.48,
-      "tp2": 67.87,
+      "tp1": 59.06,
+      "tp2": 68.68,
       "shares": null
     }
   },
@@ -1475,19 +1547,19 @@
     "company_name": "AKAM",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 116.9,
+    "entry_price": 116.68,
     "alpha_score": 59.1,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 67.16,
+      "rsi": 66.76,
       "macd_hist": 0.0,
-      "rvol": 0.31,
+      "rvol": 0.34,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 1.35,
-      "adr_pct": 4.56,
-      "iv_rank": 26.5
+      "adr_pct": 4.57,
+      "iv_rank": 26.7
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -1495,10 +1567,10 @@
       "dte": 502,
       "long_strike": 90.0,
       "short_strike": null,
-      "net_debit": 36.25,
-      "stop_price": 102.87,
-      "tp1": 147.77,
-      "tp2": 166.0,
+      "net_debit": 36.01,
+      "stop_price": 102.68,
+      "tp1": 147.48,
+      "tp2": 165.68,
       "shares": null
     }
   },
@@ -1549,7 +1621,7 @@
     "company_name": "HPE",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 49.99,
+    "entry_price": 49.93,
     "alpha_score": 59.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1570,11 +1642,11 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 46.24,
+      "stop_price": 46.19,
       "tp0_5": 0.0,
-      "tp1": 58.24,
-      "tp2": 63.12,
-      "shares": 119
+      "tp1": 58.16,
+      "tp2": 63.02,
+      "shares": 120
     }
   },
   {
@@ -1588,7 +1660,7 @@
     "company_name": "RIOT",
     "sector": "CRYPTO",
     "sub_industry": "Unknown",
-    "entry_price": 17.63,
+    "entry_price": 17.57,
     "alpha_score": 58.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1609,10 +1681,10 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 16.31,
+      "stop_price": 16.25,
       "tp0_5": 0.0,
-      "tp1": 20.53,
-      "tp2": 22.25,
+      "tp1": 20.47,
+      "tp2": 22.19,
       "shares": 340
     }
   },
@@ -1627,7 +1699,7 @@
     "company_name": "MCHP",
     "sector": "TECH SEMIS",
     "sub_industry": "Unknown",
-    "entry_price": 66.19,
+    "entry_price": 66.45,
     "alpha_score": 58.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1648,47 +1720,11 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 61.23,
+      "stop_price": 61.47,
       "tp0_5": 0.0,
-      "tp1": 77.1,
-      "tp2": 83.55,
+      "tp1": 77.41,
+      "tp2": 83.88,
       "shares": 90
-    }
-  },
-  {
-    "id": "2026-12-23_NFLX_BALANCED_SWING_BCS",
-    "date": "2026-12-23",
-    "asset_type": "OPTION",
-    "category": "BALANCED_SWING",
-    "ticker": "NFLX",
-    "company_name": "NFLX",
-    "sector": "COMM SERVICES",
-    "sub_industry": "Unknown",
-    "entry_price": 64.46,
-    "alpha_score": 57.3,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 61.01,
-      "macd_hist": 0.0,
-      "rvol": 0.43,
-      "retrace_type": "EMA50",
-      "reclaim_days": 2,
-      "market_structure": "BULLISH_HH_HL",
-      "beta": 0.56,
-      "adr_pct": 3.18,
-      "iv_rank": 24.8
-    },
-    "structure": {
-      "strategy": "Bull Call Spread (45-60 DTE)",
-      "expiration": "2026-11-20",
-      "dte": 75,
-      "long_strike": 60.0,
-      "short_strike": 80.0,
-      "net_debit": 6.3,
-      "stop_price": 59.3,
-      "tp1": 77.36,
-      "tp2": 82.52,
-      "shares": null
     }
   },
   {
@@ -1777,11 +1813,11 @@
     "company_name": "HPE",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 49.99,
+    "entry_price": 49.93,
     "alpha_score": 55.6,
     "technical_snapshot": {
       "ema50": 49.01,
-      "rsi": 56.49,
+      "rsi": 56.39,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
@@ -1789,7 +1825,7 @@
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 2.76,
       "adr_pct": 4.88,
-      "iv_rank": 66.5
+      "iv_rank": 66.4
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1799,9 +1835,9 @@
       "long_strike": 50.0,
       "short_strike": 60.0,
       "net_debit": 3.8,
-      "stop_price": 46.24,
-      "tp1": 57.49,
-      "tp2": 62.49,
+      "stop_price": 46.19,
+      "tp1": 57.42,
+      "tp2": 62.41,
       "shares": null
     }
   },
@@ -1891,11 +1927,11 @@
     "company_name": "RIOT",
     "sector": "CRYPTO",
     "sub_industry": "Unknown",
-    "entry_price": 17.63,
+    "entry_price": 17.57,
     "alpha_score": 53.3,
     "technical_snapshot": {
       "ema50": 17.55,
-      "rsi": 50.84,
+      "rsi": 50.56,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
@@ -1907,15 +1943,51 @@
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
-      "contract": "Feb 19 $18/$22 Call Spread",
+      "contract": "Feb 19 $17/$22 Call Spread",
       "expiration": "2027-02-19",
       "dte": 58,
-      "long_strike": 17.5,
-      "short_strike": 22.5,
+      "long_strike": 17.0,
+      "short_strike": 22.0,
       "net_debit": 1.9,
-      "stop_price": 16.31,
-      "tp1": 20.27,
-      "tp2": 22.04,
+      "stop_price": 16.25,
+      "tp1": 20.21,
+      "tp2": 21.96,
+      "shares": null
+    }
+  },
+  {
+    "id": "2026-12-23_SBUX_BALANCED_SWING_BCS",
+    "date": "2026-12-23",
+    "asset_type": "OPTION",
+    "category": "BALANCED_SWING",
+    "ticker": "SBUX",
+    "company_name": "SBUX",
+    "sector": "CONSUMER DISC",
+    "sub_industry": "Unknown",
+    "entry_price": 105.36,
+    "alpha_score": 53.1,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.15,
+      "macd_hist": 0.0,
+      "rvol": 0.19,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "CONSOLIDATION_BASE",
+      "beta": 0.64,
+      "adr_pct": 2.11,
+      "iv_rank": 34.4
+    },
+    "structure": {
+      "strategy": "Bull Call Spread (45-60 DTE)",
+      "expiration": "2026-11-20",
+      "dte": 75,
+      "long_strike": 105.0,
+      "short_strike": 130.0,
+      "net_debit": 9.5,
+      "stop_price": 96.93,
+      "tp1": 126.44,
+      "tp2": 134.87,
       "shares": null
     }
   },
@@ -2070,42 +2142,6 @@
     }
   },
   {
-    "id": "2026-12-23_SBUX_BALANCED_SWING_BCS",
-    "date": "2026-12-23",
-    "asset_type": "OPTION",
-    "category": "BALANCED_SWING",
-    "ticker": "SBUX",
-    "company_name": "SBUX",
-    "sector": "CONSUMER DISC",
-    "sub_industry": "Unknown",
-    "entry_price": 104.95,
-    "alpha_score": 49.4,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 49.19,
-      "macd_hist": 0.0,
-      "rvol": 0.1,
-      "retrace_type": "EMA50",
-      "reclaim_days": 2,
-      "market_structure": "CONSOLIDATION_BASE",
-      "beta": 0.64,
-      "adr_pct": 2.11,
-      "iv_rank": 33.0
-    },
-    "structure": {
-      "strategy": "Bull Call Spread (45-60 DTE)",
-      "expiration": "2026-11-20",
-      "dte": 75,
-      "long_strike": 100.0,
-      "short_strike": 130.0,
-      "net_debit": 11.4,
-      "stop_price": 96.55,
-      "tp1": 125.95,
-      "tp2": 134.35,
-      "shares": null
-    }
-  },
-  {
     "id": "2026-12-23_AAPL_BALANCED_SWING_BCS",
     "date": "2026-12-23",
     "asset_type": "OPTION",
@@ -2114,19 +2150,19 @@
     "company_name": "AAPL",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 342.31,
-    "alpha_score": 48.3,
+    "entry_price": 342.77,
+    "alpha_score": 50.3,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 49.67,
+      "rsi": 50.1,
       "macd_hist": 0.0,
-      "rvol": 0.18,
+      "rvol": 0.2,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.51,
       "adr_pct": 1.9,
-      "iv_rank": 31.9
+      "iv_rank": 32.0
     },
     "structure": {
       "strategy": "Bull Call Spread (45-60 DTE)",
@@ -2135,9 +2171,9 @@
       "long_strike": 340.0,
       "short_strike": 420.0,
       "net_debit": 30.4,
-      "stop_price": 314.93,
-      "tp1": 410.76,
-      "tp2": 438.14,
+      "stop_price": 315.35,
+      "tp1": 411.32,
+      "tp2": 438.74,
       "shares": null
     }
   },
@@ -2178,6 +2214,42 @@
     }
   },
   {
+    "id": "2026-12-23_WM_BALANCED_SWING_BCS",
+    "date": "2026-12-23",
+    "asset_type": "OPTION",
+    "category": "BALANCED_SWING",
+    "ticker": "WM",
+    "company_name": "WM",
+    "sector": "INDUSTRIALS",
+    "sub_industry": "Unknown",
+    "entry_price": 239.2,
+    "alpha_score": 45.9,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.62,
+      "macd_hist": 0.0,
+      "rvol": 0.15,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "CONSOLIDATION_BASE",
+      "beta": -0.08,
+      "adr_pct": 1.52,
+      "iv_rank": 8.7
+    },
+    "structure": {
+      "strategy": "Bull Call Spread (45-60 DTE)",
+      "expiration": "2026-11-20",
+      "dte": 75,
+      "long_strike": 235.0,
+      "short_strike": 290.0,
+      "net_debit": 6.72,
+      "stop_price": 220.06,
+      "tp1": 287.05,
+      "tp2": 306.19,
+      "shares": null
+    }
+  },
+  {
     "id": "2026-12-23_PGR_BALANCED_SWING_BCS",
     "date": "2026-12-23",
     "asset_type": "OPTION",
@@ -2214,42 +2286,6 @@
     }
   },
   {
-    "id": "2026-12-23_WM_BALANCED_SWING_BCS",
-    "date": "2026-12-23",
-    "asset_type": "OPTION",
-    "category": "BALANCED_SWING",
-    "ticker": "WM",
-    "company_name": "WM",
-    "sector": "INDUSTRIALS",
-    "sub_industry": "Unknown",
-    "entry_price": 239.04,
-    "alpha_score": 40.6,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 50.35,
-      "macd_hist": 0.0,
-      "rvol": 0.12,
-      "retrace_type": "EMA50",
-      "reclaim_days": 2,
-      "market_structure": "CONSOLIDATION_BASE",
-      "beta": -0.08,
-      "adr_pct": 1.52,
-      "iv_rank": 8.3
-    },
-    "structure": {
-      "strategy": "Bull Call Spread (45-60 DTE)",
-      "expiration": "2026-11-20",
-      "dte": 75,
-      "long_strike": 235.0,
-      "short_strike": 290.0,
-      "net_debit": 6.95,
-      "stop_price": 219.92,
-      "tp1": 286.84,
-      "tp2": 305.96,
-      "shares": null
-    }
-  },
-  {
     "id": "2026-12-23_GEHC_BALANCED_SWING_BCS",
     "date": "2026-12-23",
     "asset_type": "OPTION",
@@ -2262,9 +2298,9 @@
     "alpha_score": 40.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 47.98,
+      "rsi": 47.96,
       "macd_hist": 0.0,
-      "rvol": 0.23,
+      "rvol": 0.26,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
