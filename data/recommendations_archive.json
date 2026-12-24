@@ -374,12 +374,12 @@
       "ema50": 0.0,
       "rsi": 55.42,
       "macd_hist": 0.0,
-      "rvol": 0.23,
+      "rvol": 0.24,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
       "beta": 0.32,
-      "adr_pct": 2.26,
+      "adr_pct": 2.25,
       "iv_rank": 40.0
     },
     "structure": {
@@ -842,7 +842,7 @@
       "ema50": 0.0,
       "rsi": 51.89,
       "macd_hist": 0.0,
-      "rvol": 0.26,
+      "rvol": 0.42,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
@@ -1361,7 +1361,7 @@
       "ema50": 0.0,
       "rsi": 56.84,
       "macd_hist": 0.0,
-      "rvol": 0.25,
+      "rvol": 0.35,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
@@ -1813,7 +1813,7 @@
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.02,
-      "adr_pct": 1.8,
+      "adr_pct": 1.79,
       "iv_rank": 40.4
     },
     "structure": {
@@ -2116,7 +2116,7 @@
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 2.13,
-      "adr_pct": 5.31,
+      "adr_pct": 5.29,
       "iv_rank": 40.0
     },
     "structure": {
@@ -2650,7 +2650,7 @@
       "dte": 75,
       "long_strike": 110.0,
       "short_strike": 140.0,
-      "net_debit": 11.4,
+      "net_debit": 5.6,
       "stop_price": 103.89,
       "tp1": 135.5,
       "tp2": 144.53,
