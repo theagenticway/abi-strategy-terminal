@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-24",
-    "timestamp": "2026-12-24 18:01:28",
+    "timestamp": "2026-12-24 18:31:26",
     "total_alerts": 524,
     "reclaims": 79,
     "confirmed": 79,
@@ -9,7 +9,7 @@
     "dead": 0,
     "retrace_ote": 59,
     "retrace_db": 68,
-    "retrace_ema50": 211,
+    "retrace_ema50": 213,
     "retrace_ma150": 17,
     "beta_lt_1": 383,
     "beta_1_to_1_5": 65,
@@ -27,10 +27,10 @@
       "below_floor": 236,
       "stale_reclaim": 209,
       "wrong_retrace": 2,
-      "low_runway": 17,
+      "low_runway": 16,
       "pending_eod": 0,
-      "illiquid_options": 15,
-      "qualified": 59
+      "illiquid_options": 10,
+      "qualified": 60
     },
     "offense_pct": 50,
     "regime": "MIXED",
