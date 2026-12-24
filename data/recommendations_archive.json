@@ -44,18 +44,18 @@
     "company_name": "TSCO",
     "sector": "CONSUMER DISC",
     "sub_industry": "Unknown",
-    "entry_price": 36.41,
+    "entry_price": 36.53,
     "alpha_score": 85.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 53.04,
+      "rsi": 53.66,
       "macd_hist": 0.0,
-      "rvol": 0.27,
+      "rvol": 0.43,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
       "beta": 0.06,
-      "adr_pct": 3.07,
+      "adr_pct": 3.09,
       "iv_rank": 40.0
     },
     "structure": {
@@ -66,8 +66,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 34.96,
-      "tp1": 40.03,
-      "tp2": 41.48,
+      "tp1": 40.45,
+      "tp2": 42.02,
       "shares": 164
     }
   },
@@ -80,13 +80,13 @@
     "company_name": "RSP",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 218.04,
+    "entry_price": 217.84,
     "alpha_score": 83.0,
     "technical_snapshot": {
-      "ema50": 215.46,
-      "rsi": 56.4,
+      "ema50": 215.45,
+      "rsi": 56.03,
       "macd_hist": 0.0,
-      "rvol": 0.36,
+      "rvol": 0.47,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "BULLISH_HH_HL",
@@ -102,8 +102,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 204.43,
-      "tp1": 272.55,
-      "tp2": 327.06,
+      "tp1": 272.3,
+      "tp2": 326.76,
       "shares": 27
     }
   },
@@ -116,13 +116,13 @@
     "company_name": "SPY",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 740.02,
+    "entry_price": 740.21,
     "alpha_score": 83.0,
     "technical_snapshot": {
-      "ema50": 734.59,
-      "rsi": 56.7,
+      "ema50": 734.6,
+      "rsi": 56.77,
       "macd_hist": 0.0,
-      "rvol": 0.31,
+      "rvol": 0.44,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "BULLISH_HH_HL",
@@ -138,8 +138,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 714.93,
-      "tp1": 925.02,
-      "tp2": 1110.03,
+      "tp1": 925.26,
+      "tp2": 1110.32,
       "shares": 8
     }
   },
@@ -152,13 +152,13 @@
     "company_name": "VCR",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 393.28,
+    "entry_price": 392.85,
     "alpha_score": 83.0,
     "technical_snapshot": {
-      "ema50": 387.94,
-      "rsi": 55.14,
+      "ema50": 387.93,
+      "rsi": 54.78,
       "macd_hist": 0.0,
-      "rvol": 0.52,
+      "rvol": 0.65,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "BULLISH_HH_HL",
@@ -174,8 +174,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 374.15,
-      "tp1": 491.6,
-      "tp2": 589.92,
+      "tp1": 491.06,
+      "tp2": 589.28,
       "shares": 15
     }
   },
@@ -188,13 +188,13 @@
     "company_name": "HLT",
     "sector": "CONSUMER DISC",
     "sub_industry": "Unknown",
-    "entry_price": 358.05,
+    "entry_price": 357.28,
     "alpha_score": 83.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 48.05,
+      "rsi": 47.09,
       "macd_hist": 0.0,
-      "rvol": 0.17,
+      "rvol": 0.3,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
@@ -209,9 +209,9 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 349.18,
-      "tp1": 380.23,
-      "tp2": 389.1,
+      "stop_price": 349.15,
+      "tp1": 377.6,
+      "tp2": 385.73,
       "shares": 16
     }
   },
@@ -224,13 +224,13 @@
     "company_name": "VFH",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 134.37,
+    "entry_price": 134.32,
     "alpha_score": 82.0,
     "technical_snapshot": {
       "ema50": 134.73,
-      "rsi": 52.29,
+      "rsi": 52.16,
       "macd_hist": 0.0,
-      "rvol": 0.17,
+      "rvol": 0.24,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
@@ -246,8 +246,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 128.88,
-      "tp1": 167.96,
-      "tp2": 201.56,
+      "tp1": 167.9,
+      "tp2": 201.48,
       "shares": 44
     }
   },
@@ -296,18 +296,18 @@
     "company_name": "VDC",
     "sector": "INDEX",
     "sub_industry": "Unknown",
-    "entry_price": 243.03,
+    "entry_price": 243.32,
     "alpha_score": 80.0,
     "technical_snapshot": {
-      "ema50": 242.46,
-      "rsi": 48.2,
+      "ema50": 242.47,
+      "rsi": 48.75,
       "macd_hist": 0.0,
-      "rvol": 0.25,
+      "rvol": 0.32,
       "retrace_type": "EMA50",
       "reclaim_days": 0,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.04,
-      "adr_pct": 1.25,
+      "adr_pct": 1.26,
       "iv_rank": 40.0
     },
     "structure": {
@@ -318,8 +318,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 225.02,
-      "tp1": 303.79,
-      "tp2": 364.55,
+      "tp1": 304.15,
+      "tp2": 364.98,
       "shares": 24
     }
   },
@@ -332,13 +332,13 @@
     "company_name": "UAL",
     "sector": "INDUSTRIALS",
     "sub_industry": "Unknown",
-    "entry_price": 108.34,
+    "entry_price": 108.29,
     "alpha_score": 80.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 52.09,
+      "rsi": 52.03,
       "macd_hist": 0.0,
-      "rvol": 0.17,
+      "rvol": 0.26,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
@@ -354,8 +354,8 @@
       "short_strike": null,
       "net_debit": null,
       "stop_price": 105.39,
-      "tp1": 115.72,
-      "tp2": 118.67,
+      "tp1": 115.54,
+      "tp2": 118.44,
       "shares": 55
     }
   },
@@ -368,18 +368,18 @@
     "company_name": "XYL",
     "sector": "INDUSTRIALS",
     "sub_industry": "Unknown",
-    "entry_price": 98.4,
+    "entry_price": 98.55,
     "alpha_score": 78.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 55.15,
+      "rsi": 55.51,
       "macd_hist": 0.0,
-      "rvol": 0.12,
+      "rvol": 0.24,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
       "beta": 0.32,
-      "adr_pct": 2.24,
+      "adr_pct": 2.25,
       "iv_rank": 40.0
     },
     "structure": {
@@ -389,9 +389,9 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 96.32,
-      "tp1": 103.6,
-      "tp2": 105.68,
+      "stop_price": 96.33,
+      "tp1": 104.1,
+      "tp2": 106.32,
       "shares": 60
     }
   },
@@ -836,18 +836,18 @@
     "company_name": "ES",
     "sector": "UTILITIES",
     "sub_industry": "Unknown",
-    "entry_price": 69.93,
+    "entry_price": 70.33,
     "alpha_score": 73.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 49.68,
+      "rsi": 52.0,
       "macd_hist": 0.0,
-      "rvol": 0.08,
+      "rvol": 0.26,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "BULLISH_HH_HL",
       "beta": -0.07,
-      "adr_pct": 1.54,
+      "adr_pct": 1.57,
       "iv_rank": 40.0
     },
     "structure": {
@@ -857,9 +857,9 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 68.41,
-      "tp1": 73.73,
-      "tp2": 75.25,
+      "stop_price": 68.43,
+      "tp1": 75.08,
+      "tp2": 76.98,
       "shares": 85
     }
   },
@@ -944,19 +944,19 @@
     "company_name": "GEN",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 32.76,
+    "entry_price": 32.82,
     "alpha_score": 69.3,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 62.67,
+      "rsi": 62.98,
       "macd_hist": 0.0,
-      "rvol": 0.12,
+      "rvol": 0.21,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 0.43,
       "adr_pct": 3.12,
-      "iv_rank": 19.8
+      "iv_rank": 20.1
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -964,10 +964,10 @@
       "dte": 502,
       "long_strike": 25.0,
       "short_strike": null,
-      "net_debit": 10.38,
+      "net_debit": 10.45,
       "stop_price": 24.94,
-      "tp1": 49.96,
-      "tp2": 60.13,
+      "tp1": 50.16,
+      "tp2": 60.4,
       "shares": null
     }
   },
@@ -1018,7 +1018,7 @@
     "company_name": "SMCI",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 27.8,
+    "entry_price": 27.68,
     "alpha_score": 69.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1039,11 +1039,11 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 25.72,
+      "stop_price": 25.6,
       "tp0_5": 0.0,
-      "tp1": 32.38,
-      "tp2": 35.08,
-      "shares": 215
+      "tp1": 32.26,
+      "tp2": 34.96,
+      "shares": 216
     }
   },
   {
@@ -1098,9 +1098,9 @@
     "alpha_score": 68.3,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 61.99,
+      "rsi": 61.98,
       "macd_hist": 0.0,
-      "rvol": 0.15,
+      "rvol": 0.27,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
@@ -1241,19 +1241,19 @@
     "company_name": "PAYX",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 112.89,
+    "entry_price": 112.92,
     "alpha_score": 64.1,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 52.34,
+      "rsi": 52.41,
       "macd_hist": 0.0,
-      "rvol": 0.17,
+      "rvol": 0.33,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": -0.13,
-      "adr_pct": 2.57,
-      "iv_rank": 11.5
+      "adr_pct": 2.58,
+      "iv_rank": 11.6
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -1261,10 +1261,10 @@
       "dte": 502,
       "long_strike": 90.0,
       "short_strike": null,
-      "net_debit": 31.92,
-      "stop_price": 99.34,
-      "tp1": 142.7,
-      "tp2": 160.31,
+      "net_debit": 31.95,
+      "stop_price": 99.37,
+      "tp1": 142.73,
+      "tp2": 160.34,
       "shares": null
     }
   },
@@ -1281,9 +1281,9 @@
     "alpha_score": 62.2,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 57.05,
+      "rsi": 57.03,
       "macd_hist": 0.0,
-      "rvol": 0.14,
+      "rvol": 0.25,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
@@ -1315,19 +1315,19 @@
     "company_name": "GEV",
     "sector": "INDUSTRIALS",
     "sub_industry": "Unknown",
-    "entry_price": 818.55,
+    "entry_price": 814.46,
     "alpha_score": 61.0,
     "technical_snapshot": {
-      "ema50": 810.45,
-      "rsi": 55.73,
+      "ema50": 810.29,
+      "rsi": 55.16,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
       "reclaim_days": 3,
       "market_structure": "BULLISH_HH_HL",
-      "beta": 1.94,
+      "beta": 1.93,
       "adr_pct": 3.51,
-      "iv_rank": 68.2
+      "iv_rank": 68.3
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1337,9 +1337,45 @@
       "long_strike": 800.0,
       "short_strike": 965.0,
       "net_debit": 62.7,
-      "stop_price": 757.16,
-      "tp1": 941.33,
-      "tp2": 1023.19,
+      "stop_price": 753.38,
+      "tp1": 936.63,
+      "tp2": 1018.08,
+      "shares": null
+    }
+  },
+  {
+    "id": "2026-12-24_LUV_BALANCED_SWING_BCS",
+    "date": "2026-12-24",
+    "asset_type": "OPTION",
+    "category": "BALANCED_SWING",
+    "ticker": "LUV",
+    "company_name": "LUV",
+    "sector": "INDUSTRIALS",
+    "sub_industry": "Unknown",
+    "entry_price": 43.67,
+    "alpha_score": 60.5,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.65,
+      "macd_hist": 0.0,
+      "rvol": 0.3,
+      "retrace_type": "EMA50",
+      "reclaim_days": 2,
+      "market_structure": "CONSOLIDATION_BASE",
+      "beta": 0.89,
+      "adr_pct": 3.38,
+      "iv_rank": 40.0
+    },
+    "structure": {
+      "strategy": "Bull Call Spread (45-60 DTE)",
+      "expiration": "2026-11-20",
+      "dte": 75,
+      "long_strike": 42.5,
+      "short_strike": 52.5,
+      "net_debit": 3.8,
+      "stop_price": 40.18,
+      "tp1": 52.4,
+      "tp2": 55.89,
       "shares": null
     }
   },
@@ -1354,19 +1390,19 @@
     "company_name": "CRWV",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 57.92,
-    "alpha_score": 61.0,
+    "entry_price": 57.05,
+    "alpha_score": 60.3,
     "technical_snapshot": {
-      "ema50": 54.9,
-      "rsi": 59.14,
+      "ema50": 54.87,
+      "rsi": 58.29,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
       "reclaim_days": 3,
       "market_structure": "BULLISH_HH_HL",
-      "beta": 3.89,
+      "beta": 3.88,
       "adr_pct": 8.19,
-      "iv_rank": 47.0
+      "iv_rank": 46.7
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1376,45 +1412,9 @@
       "long_strike": 55.0,
       "short_strike": 65.0,
       "net_debit": 3.8,
-      "stop_price": 53.58,
-      "tp1": 66.61,
-      "tp2": 72.4,
-      "shares": null
-    }
-  },
-  {
-    "id": "2026-12-24_LUV_BALANCED_SWING_BCS",
-    "date": "2026-12-24",
-    "asset_type": "OPTION",
-    "category": "BALANCED_SWING",
-    "ticker": "LUV",
-    "company_name": "LUV",
-    "sector": "INDUSTRIALS",
-    "sub_industry": "Unknown",
-    "entry_price": 43.8,
-    "alpha_score": 60.5,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 51.14,
-      "macd_hist": 0.0,
-      "rvol": 0.14,
-      "retrace_type": "EMA50",
-      "reclaim_days": 2,
-      "market_structure": "CONSOLIDATION_BASE",
-      "beta": 0.9,
-      "adr_pct": 3.37,
-      "iv_rank": 40.6
-    },
-    "structure": {
-      "strategy": "Bull Call Spread (45-60 DTE)",
-      "expiration": "2026-11-20",
-      "dte": 75,
-      "long_strike": 42.5,
-      "short_strike": 55.0,
-      "net_debit": 4.75,
-      "stop_price": 40.3,
-      "tp1": 52.55,
-      "tp2": 56.05,
+      "stop_price": 52.77,
+      "tp1": 65.61,
+      "tp2": 71.31,
       "shares": null
     }
   },
@@ -1429,7 +1429,7 @@
     "company_name": "GEV",
     "sector": "INDUSTRIALS",
     "sub_industry": "Unknown",
-    "entry_price": 818.55,
+    "entry_price": 814.46,
     "alpha_score": 60.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1439,7 +1439,7 @@
       "retrace_type": "EMA50",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
-      "beta": 1.94,
+      "beta": 1.93,
       "adr_pct": 3.51,
       "iv_rank": 50.0
     },
@@ -1450,10 +1450,10 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 757.16,
+      "stop_price": 753.38,
       "tp0_5": 0.0,
-      "tp1": 953.61,
-      "tp2": 1033.41,
+      "tp1": 948.84,
+      "tp2": 1028.24,
       "shares": 7
     }
   },
@@ -1468,7 +1468,7 @@
     "company_name": "RIOT",
     "sector": "CRYPTO",
     "sub_industry": "Unknown",
-    "entry_price": 17.73,
+    "entry_price": 17.63,
     "alpha_score": 60.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1478,7 +1478,7 @@
       "retrace_type": "EMA50",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
-      "beta": 2.23,
+      "beta": 2.22,
       "adr_pct": 6.61,
       "iv_rank": 50.0
     },
@@ -1489,50 +1489,11 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 16.4,
+      "stop_price": 16.31,
       "tp0_5": 0.0,
-      "tp1": 20.66,
-      "tp2": 22.39,
-      "shares": 338
-    }
-  },
-  {
-    "id": "2026-12-24_CRWV_HIGH_RISK_RADAR_STOCK",
-    "date": "2026-12-24",
-    "asset_type": "EQUITY",
-    "category": "HIGH_RISK_SPRINT",
-    "is_radar": true,
-    "execution_intent": "RADAR_SURVEILLANCE",
-    "ticker": "CRWV",
-    "company_name": "CRWV",
-    "sector": "TECH SOFTWARE",
-    "sub_industry": "Unknown",
-    "entry_price": 57.92,
-    "alpha_score": 60.0,
-    "technical_snapshot": {
-      "ema50": 0.0,
-      "rsi": 50.0,
-      "macd_hist": 0.0,
-      "rvol": 1.2,
-      "retrace_type": "EMA50",
-      "reclaim_days": 1,
-      "market_structure": "NEUTRAL",
-      "beta": 3.89,
-      "adr_pct": 8.19,
-      "iv_rank": 50.0
-    },
-    "structure": {
-      "strategy": "High-Risk Sprint (Common Shares)",
-      "expiration": "N/A",
-      "dte": 0,
-      "long_strike": null,
-      "short_strike": null,
-      "net_debit": null,
-      "stop_price": 53.58,
-      "tp0_5": 0.0,
-      "tp1": 67.47,
-      "tp2": 73.11,
-      "shares": 103
+      "tp1": 20.53,
+      "tp2": 22.25,
+      "shares": 340
     }
   },
   {
@@ -1647,6 +1608,45 @@
     }
   },
   {
+    "id": "2026-12-24_CRWV_HIGH_RISK_RADAR_STOCK",
+    "date": "2026-12-24",
+    "asset_type": "EQUITY",
+    "category": "HIGH_RISK_SPRINT",
+    "is_radar": true,
+    "execution_intent": "RADAR_SURVEILLANCE",
+    "ticker": "CRWV",
+    "company_name": "CRWV",
+    "sector": "TECH SOFTWARE",
+    "sub_industry": "Unknown",
+    "entry_price": 57.05,
+    "alpha_score": 58.0,
+    "technical_snapshot": {
+      "ema50": 0.0,
+      "rsi": 50.0,
+      "macd_hist": 0.0,
+      "rvol": 1.2,
+      "retrace_type": "EMA50",
+      "reclaim_days": 1,
+      "market_structure": "NEUTRAL",
+      "beta": 3.88,
+      "adr_pct": 8.19,
+      "iv_rank": 50.0
+    },
+    "structure": {
+      "strategy": "High-Risk Sprint (Common Shares)",
+      "expiration": "N/A",
+      "dte": 0,
+      "long_strike": null,
+      "short_strike": null,
+      "net_debit": null,
+      "stop_price": 52.77,
+      "tp0_5": 0.0,
+      "tp1": 66.47,
+      "tp2": 72.03,
+      "shares": 105
+    }
+  },
+  {
     "id": "2026-12-24_RCL_BALANCED_SWING_BCS",
     "date": "2026-12-24",
     "asset_type": "OPTION",
@@ -1730,19 +1730,19 @@
     "company_name": "GILD",
     "sector": "HEALTHCARE",
     "sub_industry": "Unknown",
-    "entry_price": 163.15,
+    "entry_price": 163.33,
     "alpha_score": 56.8,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 48.25,
+      "rsi": 48.55,
       "macd_hist": 0.0,
-      "rvol": 0.11,
+      "rvol": 0.2,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.29,
       "adr_pct": 2.12,
-      "iv_rank": 46.2
+      "iv_rank": 46.5
     },
     "structure": {
       "strategy": "Bull Call Spread (45-60 DTE)",
@@ -1751,9 +1751,9 @@
       "long_strike": 160.0,
       "short_strike": 200.0,
       "net_debit": 15.2,
-      "stop_price": 150.1,
-      "tp1": 195.78,
-      "tp2": 208.83,
+      "stop_price": 150.26,
+      "tp1": 196.0,
+      "tp2": 209.08,
       "shares": null
     }
   },
@@ -1766,19 +1766,19 @@
     "company_name": "EG",
     "sector": "FINANCIALS",
     "sub_industry": "Unknown",
-    "entry_price": 402.71,
+    "entry_price": 403.05,
     "alpha_score": 56.1,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 49.36,
+      "rsi": 49.68,
       "macd_hist": 0.0,
-      "rvol": 0.15,
+      "rvol": 0.28,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.02,
       "adr_pct": 1.79,
-      "iv_rank": 39.6
+      "iv_rank": 40.1
     },
     "structure": {
       "strategy": "Bull Call Spread (45-60 DTE)",
@@ -1787,9 +1787,9 @@
       "long_strike": 400.0,
       "short_strike": 490.0,
       "net_debit": 34.2,
-      "stop_price": 370.49,
-      "tp1": 483.26,
-      "tp2": 515.48,
+      "stop_price": 370.81,
+      "tp1": 483.65,
+      "tp2": 515.89,
       "shares": null
     }
   },
@@ -1804,7 +1804,7 @@
     "company_name": "STX",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 606.83,
+    "entry_price": 601.03,
     "alpha_score": 55.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -1815,7 +1815,7 @@
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 3.08,
-      "adr_pct": 5.31,
+      "adr_pct": 5.33,
       "iv_rank": 50.0
     },
     "structure": {
@@ -1825,10 +1825,10 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 561.32,
+      "stop_price": 555.95,
       "tp0_5": 0.0,
-      "tp1": 706.95,
-      "tp2": 766.12,
+      "tp1": 700.21,
+      "tp2": 758.81,
       "shares": 9
     }
   },
@@ -1843,31 +1843,31 @@
     "company_name": "STX",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 606.83,
+    "entry_price": 601.03,
     "alpha_score": 54.2,
     "technical_snapshot": {
-      "ema50": 598.44,
-      "rsi": 55.99,
+      "ema50": 598.21,
+      "rsi": 55.07,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
       "reclaim_days": 3,
       "market_structure": "BULLISH_HH_HL",
       "beta": 3.08,
-      "adr_pct": 5.31,
-      "iv_rank": 53.1
+      "adr_pct": 5.33,
+      "iv_rank": 53.4
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
-      "contract": "Feb 19 $595/$715 Call Spread",
+      "contract": "Feb 19 $590/$710 Call Spread",
       "expiration": "2027-02-19",
       "dte": 57,
-      "long_strike": 595.0,
-      "short_strike": 715.0,
+      "long_strike": 590.0,
+      "short_strike": 710.0,
       "net_debit": 45.6,
-      "stop_price": 561.32,
-      "tp1": 697.85,
-      "tp2": 758.54,
+      "stop_price": 555.95,
+      "tp1": 691.18,
+      "tp2": 751.29,
       "shares": null
     }
   },
@@ -1882,19 +1882,19 @@
     "company_name": "RIOT",
     "sector": "CRYPTO",
     "sub_industry": "Unknown",
-    "entry_price": 17.73,
+    "entry_price": 17.63,
     "alpha_score": 54.0,
     "technical_snapshot": {
-      "ema50": 17.56,
-      "rsi": 51.31,
+      "ema50": 17.55,
+      "rsi": 50.83,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
       "reclaim_days": 3,
       "market_structure": "CONSOLIDATION_BASE",
-      "beta": 2.23,
+      "beta": 2.22,
       "adr_pct": 6.61,
-      "iv_rank": 41.6
+      "iv_rank": 41.7
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1904,9 +1904,9 @@
       "long_strike": 17.5,
       "short_strike": 22.5,
       "net_debit": 1.9,
-      "stop_price": 16.4,
-      "tp1": 20.39,
-      "tp2": 22.16,
+      "stop_price": 16.31,
+      "tp1": 20.27,
+      "tp2": 22.04,
       "shares": null
     }
   },
@@ -1957,11 +1957,11 @@
     "company_name": "SMCI",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 27.8,
+    "entry_price": 27.68,
     "alpha_score": 53.1,
     "technical_snapshot": {
-      "ema50": 27.52,
-      "rsi": 58.21,
+      "ema50": 27.51,
+      "rsi": 57.87,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
@@ -1969,7 +1969,7 @@
       "market_structure": "BULLISH_HH_HL",
       "beta": 2.65,
       "adr_pct": 5.49,
-      "iv_rank": 23.6
+      "iv_rank": 23.5
     },
     "structure": {
       "strategy": "High-Risk Bull Call Spread",
@@ -1979,9 +1979,9 @@
       "long_strike": 25.0,
       "short_strike": 30.0,
       "net_debit": 1.9,
-      "stop_price": 25.72,
-      "tp1": 31.97,
-      "tp2": 34.75,
+      "stop_price": 25.6,
+      "tp1": 31.83,
+      "tp2": 34.6,
       "shares": null
     }
   },
@@ -2069,19 +2069,19 @@
     "company_name": "ZETA",
     "sector": "TECH SOFTWARE",
     "sub_industry": "Unknown",
-    "entry_price": 37.38,
+    "entry_price": 37.24,
     "alpha_score": 51.1,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 57.44,
+      "rsi": 57.02,
       "macd_hist": 0.0,
-      "rvol": 0.19,
+      "rvol": 0.29,
       "retrace_type": "Stage2_Stack",
       "reclaim_days": 1,
       "market_structure": "NEUTRAL",
       "beta": 2.13,
       "adr_pct": 5.29,
-      "iv_rank": 40.1
+      "iv_rank": 40.0
     },
     "structure": {
       "strategy": "Deep-ITM Call LEAPS",
@@ -2089,10 +2089,10 @@
       "dte": 502,
       "long_strike": 27.5,
       "short_strike": null,
-      "net_debit": 12.87,
+      "net_debit": 12.72,
       "stop_price": 24.83,
-      "tp1": 64.99,
-      "tp2": 81.31,
+      "tp1": 64.54,
+      "tp2": 80.68,
       "shares": null
     }
   },
@@ -2143,7 +2143,7 @@
     "company_name": "APH",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 78.73,
+    "entry_price": 78.46,
     "alpha_score": 50.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -2164,10 +2164,10 @@
       "long_strike": null,
       "short_strike": null,
       "net_debit": null,
-      "stop_price": 72.83,
+      "stop_price": 72.58,
       "tp0_5": 0.0,
-      "tp1": 91.71,
-      "tp2": 99.38,
+      "tp1": 91.4,
+      "tp2": 99.04,
       "shares": 76
     }
   },
@@ -2293,11 +2293,11 @@
     "company_name": "APH",
     "sector": "TECH CORE",
     "sub_industry": "Unknown",
-    "entry_price": 78.73,
+    "entry_price": 78.46,
     "alpha_score": 47.5,
     "technical_snapshot": {
-      "ema50": 77.84,
-      "rsi": 53.03,
+      "ema50": 77.83,
+      "rsi": 52.57,
       "macd_hist": 0.0,
       "rvol": 1.2,
       "retrace_type": "EMA50",
@@ -2315,9 +2315,9 @@
       "long_strike": 75.0,
       "short_strike": 90.0,
       "net_debit": 5.7,
-      "stop_price": 72.83,
-      "tp1": 90.54,
-      "tp2": 98.41,
+      "stop_price": 72.58,
+      "tp1": 90.23,
+      "tp2": 98.07,
       "shares": null
     }
   },
@@ -2738,30 +2738,30 @@
     "company_name": "LLY",
     "sector": "HEALTHCARE",
     "sub_industry": "Unknown",
-    "entry_price": 1344.02,
+    "entry_price": 1350.55,
     "alpha_score": 40.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 46.6,
+      "rsi": 48.3,
       "macd_hist": 0.0,
-      "rvol": 0.19,
+      "rvol": 0.3,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": 0.27,
       "adr_pct": 2.19,
-      "iv_rank": 5.8
+      "iv_rank": 7.0
     },
     "structure": {
       "strategy": "Bull Call Spread (45-60 DTE)",
       "expiration": "2026-11-20",
       "dte": 75,
-      "long_strike": 1325.0,
+      "long_strike": 1350.0,
       "short_strike": 1625.0,
-      "net_debit": 114.0,
-      "stop_price": 1236.5,
-      "tp1": 1612.82,
-      "tp2": 1720.34,
+      "net_debit": 104.5,
+      "stop_price": 1242.51,
+      "tp1": 1620.65,
+      "tp2": 1728.69,
       "shares": null
     }
   },
@@ -2774,19 +2774,19 @@
     "company_name": "CB",
     "sector": "FINANCIALS",
     "sub_industry": "Unknown",
-    "entry_price": 362.27,
+    "entry_price": 362.73,
     "alpha_score": 40.0,
     "technical_snapshot": {
       "ema50": 0.0,
-      "rsi": 48.89,
+      "rsi": 49.41,
       "macd_hist": 0.0,
-      "rvol": 0.11,
+      "rvol": 0.2,
       "retrace_type": "EMA50",
       "reclaim_days": 2,
       "market_structure": "CONSOLIDATION_BASE",
       "beta": -0.02,
       "adr_pct": 1.39,
-      "iv_rank": 22.5
+      "iv_rank": 22.9
     },
     "structure": {
       "strategy": "Bull Call Spread (45-60 DTE)",
@@ -2795,9 +2795,9 @@
       "long_strike": 360.0,
       "short_strike": 440.0,
       "net_debit": 13.75,
-      "stop_price": 333.29,
-      "tp1": 434.72,
-      "tp2": 463.7,
+      "stop_price": 333.71,
+      "tp1": 435.28,
+      "tp2": 464.3,
       "shares": null
     }
   },
@@ -3026,7 +3026,7 @@
     "company_name": "STZ",
     "sector": "CONSUMER STAPLES",
     "sub_industry": "Unknown",
-    "entry_price": 134.21,
+    "entry_price": 133.94,
     "alpha_score": 0.0,
     "technical_snapshot": {
       "ema50": 0.0,
@@ -3047,9 +3047,9 @@
       "long_strike": 135.0,
       "short_strike": 120.0,
       "net_debit": 5.7,
-      "stop_price": 138.24,
-      "tp1": 118.1,
-      "tp2": 110.05,
+      "stop_price": 137.96,
+      "tp1": 117.87,
+      "tp2": 109.83,
       "shares": null
     }
   },
