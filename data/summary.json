@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-30",
+    "timestamp": "2026-12-30 14:01:25",
+    "total_alerts": 524,
+    "reclaims": 19,
+    "confirmed": 19,
+    "below": 505,
+    "dead": 0,
+    "retrace_ote": 54,
+    "retrace_db": 38,
+    "retrace_ema50": 221,
+    "retrace_ma150": 20,
+    "beta_lt_1": 384,
+    "beta_1_to_1_5": 64,
+    "beta_gt_1_5": 76,
+    "top_sectors": "FINANCIALS(69), HEALTHCARE(64), INDUSTRIALS(63)",
+    "macro_ratio": 0.04,
+    "total_alerts_session": 524,
+    "total_alerts_cumulative": 122622,
+    "reclaims_session": 19,
+    "reclaims_cumulative": 34203,
+    "winrate_session": "3.6%",
+    "winrate_cumulative": "27.9%",
+    "funnel_diagnostic": {
+      "scanned": 540,
+      "below_floor": 244,
+      "stale_reclaim": 260,
+      "wrong_retrace": 0,
+      "low_runway": 2,
+      "pending_eod": 0,
+      "illiquid_options": 1,
+      "qualified": 16
+    },
+    "offense_pct": 45,
+    "regime": "MIXED",
+    "regime_desc": "MIXED \u2014 No clear rotation"
+  },
+  {
     "date": "2026-12-29",
     "timestamp": "2026-12-29 22:17:49",
     "total_alerts": 524,
@@ -7977,24 +8014,5 @@
     "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
     "macro_ratio": 0.41,
     "regime": "RISK-ON"
-  },
-  {
-    "date": "2025-12-29",
-    "timestamp": "2026-09-06 20:10:09",
-    "total_alerts": 454,
-    "reclaims": 175,
-    "confirmed": 175,
-    "below": 279,
-    "dead": 0,
-    "retrace_ote": 20,
-    "retrace_db": 64,
-    "retrace_ema50": 346,
-    "retrace_ma150": 24,
-    "beta_lt_1": 292,
-    "beta_1_to_1_5": 76,
-    "beta_gt_1_5": 86,
-    "top_sectors": "FINANCIALS(67), INDUSTRIALS(57), HEALTHCARE(57)",
-    "macro_ratio": 0.39,
-    "regime": "MIXED"
   }
 ]
