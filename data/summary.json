@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-30",
-    "timestamp": "2026-12-30 21:04:26",
+    "timestamp": "2026-12-30 22:16:36",
     "total_alerts": 524,
     "reclaims": 8,
     "confirmed": 8,
@@ -29,8 +29,8 @@
       "wrong_retrace": 0,
       "low_runway": 2,
       "pending_eod": 0,
-      "illiquid_options": 15,
-      "qualified": 5
+      "illiquid_options": 17,
+      "qualified": 6
     },
     "offense_pct": 35,
     "regime": "RISK-OFF",
