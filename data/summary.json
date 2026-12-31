@@ -1,14 +1,14 @@
 [
   {
     "date": "2026-12-31",
-    "timestamp": "2026-12-31 21:13:38",
+    "timestamp": "2026-12-31 22:00:42",
     "total_alerts": 524,
     "reclaims": 3,
     "confirmed": 3,
     "below": 521,
     "dead": 0,
     "retrace_ote": 68,
-    "retrace_db": 62,
+    "retrace_db": 61,
     "retrace_ema50": 208,
     "retrace_ma150": 13,
     "beta_lt_1": 383,
@@ -25,12 +25,12 @@
     "funnel_diagnostic": {
       "scanned": 540,
       "below_floor": 333,
-      "stale_reclaim": 187,
+      "stale_reclaim": 188,
       "wrong_retrace": 0,
       "low_runway": 0,
       "pending_eod": 0,
-      "illiquid_options": 4,
-      "qualified": 4
+      "illiquid_options": 3,
+      "qualified": 3
     },
     "offense_pct": 25,
     "regime": "RISK-OFF",
